@@ -1,3 +1,5 @@
+The code is based on [Next.js 2hr tutorial](https://qiita.com/Sicut_study/items/2c9df846e96a47900e6d)
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
